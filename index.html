@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🎂</title>
+
+</head>
+
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  z-index: 10;
+}
+
+.title {
+  font-size: 3rem;
+  color: #fff;
+  animation: glow 2s infinite alternate;
+}
+
+.name {
+  font-size: 1.5rem;
+  color: #fff;
+  margin: 10px 0 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  background: #fff;
+  color: #ff4d6d;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff;
+  }
+  to {
+    text-shadow: 0 0 25px yellow;
+  }
+}
+
+/* Balloons */
+.balloons {
+  position: absolute;
+  bottom: -150px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.balloon {
+  width: 80px;
+  height: 100px;
+  background: red;
+  border-radius: 50% 50% 50% 50%;
+  animation: float 6s infinite ease-in;
+}
+
+.balloon:nth-child(1) { background: #ff4d6d; animation-delay: 0s; }
+.balloon:nth-child(2) { background: #ffd166; animation-delay: 1s; }
+.balloon:nth-child(3) { background: #06d6a0; animation-delay: 2s; }
+.balloon:nth-child(4) { background: #4dabf7; animation-delay: 3s; }
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+
+/* Extra small devices (phones, up to 480px) */
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .RUBAIDA {
+    font-size: 1.1rem;
+  }
+
+  button {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .balloon {
+    width: 50px;
+    height: 70px;
+  }
+
+  img {
+    width: 90%;
+    margin-top: 15px;
+  }
+}
+
+/* Small devices (phones, 481px – 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .title {
+    font-size: 2.4rem;
+  }
+
+  .RUBAIDA {
+    font-size: 1.3rem;
+  }
+
+  .balloon {
+    width: 60px;
+    height: 80px;
+  }
+
+  img {
+    width: 70%;
+  }
+}
+
+/* Medium devices (tablets, 768px – 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .title {
+    font-size: 2.8rem;
+  }
+
+  .RUBAIDA {
+    font-size: 1.4rem;
+  }
+
+  img {
+    width: 50%;
+  }
+}
+
+/* Large devices (laptops/desktops, 1025px – 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .title {
+    font-size: 3rem;
+  }
+
+  img {
+    width: 35%;
+  }
+}
+
+/* Extra large screens (1441px and above) */
+@media (min-width: 1441px) {
+  .title {
+    font-size: 3.5rem;
+  }
+
+  .RUBAIDA {
+    font-size: 1.6rem;
+  }
+
+  img {
+    width: 30%;
+  }
+}
+
+
+
+</style>
+
+<body>
+
+  <div class="container">
+    <h1 class="title">🎉 Happy Birthday 🎉</h1>
+    <p class="RUBAIDA">my Dear wife <span>RUBAIDA</span></p>
+
+    <button onclick="celebrate()">Celebrate 🎈</button>
+  </div>
+  <img src="myImage.jpeg" alt="My  Image">
+
+  <!-- Balloons -->
+  <div class="balloons">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+<script>
+
+
+function celebrate() {
+  alert("🎂🎉🎉🎂Happy Birthday, my love. You make my world brighter just by being in it. Every day with you feels like a blessing, and I’m so grateful to call you my wife.🫀🎂🎉 🌹");
+}
+
+
+</script>
+
+</body>
+</html>
